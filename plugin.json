@@ -1,0 +1,8 @@
+{
+  "name": "docx-report",
+  "description": "Fast, zero-dependency Word (.docx) report generator with natural Vietnamese student formatting, image embedding, tables, and automatic style linting.",
+  "suggestedPrompts": [
+    "Xuất báo cáo Word (.docx) từ kết quả thực hành và ảnh chụp màn hình",
+    "Kiểm tra lỗi XML và văn phong của file báo cáo .docx"
+  ]
+}
